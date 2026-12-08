@@ -81,7 +81,7 @@ analytics:
 # Site Author
 author:
   name             : "Sicheng Yang"
-  avatar           : "welcome.png"    # profile.png
+  avatar           : "welcome.png"
   bio              : "Student @ Tsinghua University | multimodal learning, particularly speech and audio"   # Ph.D. Student | Speech Foundation Models & Full-Duplex Interaction
   location         : "ShenZhen, China"
   employer         :

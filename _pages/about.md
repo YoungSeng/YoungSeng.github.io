@@ -12,8 +12,6 @@ redirect_from:
 
 This is Sicheng Yang's home on the web!
 
-[VisualTalk-Bench]({{ '/publication/2026-11-19' | relative_url }}) evaluates whether an avatar points to the part of a chart or diagram it is explaining.
-
 [//]: # (I’m a student at [Tsinghua Shenzhen International Graduate School]&#40;https://www.sigs.tsinghua.edu.cn/&#41;, [Tsinghua University]&#40;https://www.tsinghua.edu.cn/&#41;.)
 
 [//]: # (Ph.D. )
